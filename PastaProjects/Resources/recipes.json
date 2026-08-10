@@ -1,0 +1,150 @@
+[
+  {
+    "id": "5F3D1A10-1B2C-4E3D-9A6B-000000000001",
+    "name": "Spaghetti Carbonara",
+    "summary": "Eggs, pecorino, guanciale, and black pepper — no cream, ever.",
+    "imageSystemName": "fork.knife",
+    "baseServings": 4,
+    "cookTimeMinutes": 25,
+    "ingredients": [
+      { "name": "Spaghetti", "amount": 400, "unit": "g" },
+      { "name": "Guanciale", "amount": 150, "unit": "g" },
+      { "name": "Egg yolks", "amount": 4, "unit": "" },
+      { "name": "Whole eggs", "amount": 2, "unit": "" },
+      { "name": "Pecorino Romano", "amount": 80, "unit": "g" },
+      { "name": "Black pepper", "amount": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Boil salted water and cook spaghetti until al dente.",
+      "Render guanciale in a pan until crisp.",
+      "Whisk eggs, yolks, and pecorino together.",
+      "Toss hot pasta with guanciale off heat, then stir in the egg mixture.",
+      "Add pasta water until glossy and creamy. Finish with black pepper."
+    ]
+  },
+  {
+    "id": "5F3D1A10-1B2C-4E3D-9A6B-000000000002",
+    "name": "Aglio e Olio",
+    "summary": "Garlic, olive oil, chili flakes, and parsley. Pantry pasta perfection.",
+    "imageSystemName": "flame",
+    "baseServings": 4,
+    "cookTimeMinutes": 15,
+    "ingredients": [
+      { "name": "Spaghetti", "amount": 400, "unit": "g" },
+      { "name": "Garlic cloves", "amount": 6, "unit": "" },
+      { "name": "Olive oil", "amount": 120, "unit": "ml" },
+      { "name": "Chili flakes", "amount": 1, "unit": "tsp" },
+      { "name": "Parsley", "amount": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Cook spaghetti until al dente, reserving pasta water.",
+      "Gently fry sliced garlic in olive oil until golden.",
+      "Add chili flakes, then toss in the drained pasta.",
+      "Loosen with pasta water and finish with parsley."
+    ]
+  },
+  {
+    "id": "5F3D1A10-1B2C-4E3D-9A6B-000000000003",
+    "name": "Pesto alla Genovese",
+    "summary": "Basil, pine nuts, garlic, and parmesan blitzed into bright green sauce.",
+    "imageSystemName": "leaf",
+    "baseServings": 4,
+    "cookTimeMinutes": 20,
+    "ingredients": [
+      { "name": "Trofie pasta", "amount": 400, "unit": "g" },
+      { "name": "Basil leaves", "amount": 80, "unit": "g" },
+      { "name": "Pine nuts", "amount": 40, "unit": "g" },
+      { "name": "Parmesan", "amount": 60, "unit": "g" },
+      { "name": "Garlic clove", "amount": 1, "unit": "" },
+      { "name": "Olive oil", "amount": 150, "unit": "ml" }
+    ],
+    "steps": [
+      "Blend basil, pine nuts, garlic, parmesan, and olive oil into a pesto.",
+      "Cook pasta until al dente.",
+      "Toss pasta with pesto and a splash of pasta water."
+    ]
+  },
+  {
+    "id": "5F3D1A10-1B2C-4E3D-9A6B-000000000004",
+    "name": "Tagliatelle Bolognese",
+    "summary": "A slow-simmered beef and pork ragu over fresh tagliatelle.",
+    "imageSystemName": "fork.knife",
+    "baseServings": 6,
+    "cookTimeMinutes": 120,
+    "ingredients": [
+      { "name": "Tagliatelle", "amount": 500, "unit": "g" },
+      { "name": "Ground beef", "amount": 400, "unit": "g" },
+      { "name": "Ground pork", "amount": 200, "unit": "g" },
+      { "name": "Carrot", "amount": 1, "unit": "" },
+      { "name": "Celery stalk", "amount": 1, "unit": "" },
+      { "name": "Onion", "amount": 1, "unit": "" },
+      { "name": "Tomato paste", "amount": 2, "unit": "tbsp" },
+      { "name": "Red wine", "amount": 150, "unit": "ml" },
+      { "name": "Whole milk", "amount": 100, "unit": "ml" }
+    ],
+    "steps": [
+      "Soften the carrot, celery, and onion in olive oil.",
+      "Brown the beef and pork, then deglaze with red wine.",
+      "Stir in tomato paste and simmer low for 2 hours, finishing with milk.",
+      "Toss with cooked tagliatelle."
+    ]
+  },
+  {
+    "id": "5F3D1A10-1B2C-4E3D-9A6B-000000000005",
+    "name": "Cacio e Pepe",
+    "summary": "Just pecorino and black pepper, emulsified into a silky sauce.",
+    "imageSystemName": "circle.grid.2x2",
+    "baseServings": 2,
+    "cookTimeMinutes": 15,
+    "ingredients": [
+      { "name": "Tonnarelli", "amount": 200, "unit": "g" },
+      { "name": "Pecorino Romano", "amount": 100, "unit": "g" },
+      { "name": "Black pepper", "amount": 2, "unit": "tsp" }
+    ],
+    "steps": [
+      "Toast cracked black pepper in a dry pan.",
+      "Cook pasta until al dente, reserving starchy pasta water.",
+      "Off heat, combine pasta, pepper, and pecorino with pasta water, tossing until creamy."
+    ]
+  },
+  {
+    "id": "5F3D1A10-1B2C-4E3D-9A6B-000000000006",
+    "name": "Penne all'Arrabbiata",
+    "summary": "Tomatoes, garlic, and a fiery amount of chili — 'angry' pasta.",
+    "imageSystemName": "flame.fill",
+    "baseServings": 4,
+    "cookTimeMinutes": 30,
+    "ingredients": [
+      { "name": "Penne", "amount": 400, "unit": "g" },
+      { "name": "Canned tomatoes", "amount": 400, "unit": "g" },
+      { "name": "Garlic cloves", "amount": 3, "unit": "" },
+      { "name": "Dried chili", "amount": 2, "unit": "" },
+      { "name": "Olive oil", "amount": 60, "unit": "ml" },
+      { "name": "Parsley", "amount": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Fry garlic and chili in olive oil until fragrant.",
+      "Add canned tomatoes and simmer 20 minutes.",
+      "Cook penne until al dente, then toss with the sauce and parsley."
+    ]
+  },
+  {
+    "id": "5F3D1A10-1B2C-4E3D-9A6B-000000000007",
+    "name": "Fettuccine Alfredo",
+    "summary": "Butter and parmesan emulsified into a rich, silky sauce.",
+    "imageSystemName": "fork.knife.circle",
+    "baseServings": 4,
+    "cookTimeMinutes": 20,
+    "ingredients": [
+      { "name": "Fettuccine", "amount": 400, "unit": "g" },
+      { "name": "Butter", "amount": 115, "unit": "g" },
+      { "name": "Parmesan", "amount": 120, "unit": "g" },
+      { "name": "Pasta water", "amount": 150, "unit": "ml" }
+    ],
+    "steps": [
+      "Cook fettuccine until al dente, reserving pasta water.",
+      "Melt butter in a wide pan.",
+      "Add drained pasta, parmesan, and pasta water, tossing off heat until glossy."
+    ]
+  }
+]
